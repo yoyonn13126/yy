@@ -1,0 +1,47 @@
+h1 {
+    font-size: 50px;
+    color: rgba(203, 187, 86, 0.84);
+    font-family: 標楷體;
+    text-align: center;
+    }
+h2 {
+    text-align: center;
+    }
+#b1{
+    color: darkgreen;
+    }
+#b2{
+    color: red;
+    }
+#b3{
+    color: blue;
+    }
+#b4{
+    color: orangered;
+    }
+.footer{
+    color: firebrick;
+    }
+th, td{
+    border: solid 2px brown;
+    padding: 10px;
+    }
+th {
+    background-color: cadetblue;
+    }
+.nav123 ul li{
+    list-style-type: none;
+    display: inline;
+    margin: 0 10px;
+}
+.nav123 ul {
+    background-color: #5fa064;
+    padding: 4px;
+    margin: 0;
+}
+.nav123 ul li a {
+    color: #e1eeea;
+}
+.nav123 ul li a:hover{
+    color: brown;
+}
